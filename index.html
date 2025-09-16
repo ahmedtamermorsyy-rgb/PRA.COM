@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRA Storm Roofing Appointments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background: #004080;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 { margin: 0; font-size: 2.5em; }
+        header p { margin: 5px 0 0; font-size: 1.2em; }
+        section { padding: 40px 20px; max-width: 900px; margin: auto; }
+        .packages { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .package {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .package h3 { margin-top: 0; color: #004080; }
+        .package p { font-size: 1.1em; }
+        .package button {
+            background: #004080;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 15px;
+        }
+        .package button:hover { background: #0066cc; }
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        form input, form select, form button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+        form button {
+            background: #004080;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        form button:hover { background: #0066cc; }
+        footer { background: #004080; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        @media(max-width: 600px) { .packages { flex-direction: column; align-items: center; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SRA Storm Roofing Appointments</h1>
+    <p>High-Quality Roofing Appointments with Open-Minded Homeowners</p>
+</header>
+
+<section>
+    <h2>About Our Service</h2>
+    <p>We provide roofing appointments tailored to active, insured homeowners with roofs 3+ years old. No signed contracts are required. Schedule appointments easily with our packages below!</p>
+</section>
+
+<section>
+    <h2>Our Packages</h2>
+    <div class="packages">
+        <div class="package">
+            <h3>Starter</h3>
+            <p>5 Appointments</p>
+            <p>$125 per appointment</p>
+            <button onclick="alert('Starter Package Selected!')">Select</button>
+        </div>
+        <div class="package">
+            <h3>Standard</h3>
+            <p>10 Appointments</p>
+            <p>$110 per appointment</p>
+            <button onclick="alert('Standard Package Selected!')">Select</button>
+        </div>
+        <div class="package">
+            <h3>Premium</h3>
+            <p>50 Appointments</p>
+            <p>$105 per appointment</p>
+            <button onclick="alert('Premium Package Selected!')">Select</button>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Book an Appointment</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <select name="roof_age" required>
+            <option value="">Roof Age</option>
+            <option value="3-5">3-5 years</option>
+            <option value="6-10">6-10 years</option>
+            <option value="10+">10+ years</option>
+        </select>
+        <select name="insurance" required>
+            <option value="">Do you have active insurance?</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>Contact us: info@sraroofing.com | Phone: +1 (123) 456-7890</p>
+    <p>&copy; 2025 SRA Storm Roofing Appointments</p>
+</footer>
+
+<script>
+    function submitForm(e) {
+        e.preventDefault();
+        alert('Thank you! Your appointment request has been submitted.');
+    }
+</script>
+
+</body>
+</html>
